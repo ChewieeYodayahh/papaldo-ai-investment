@@ -14,7 +14,7 @@ import { Footer } from '../sections/footer'
  * service or a retention rule changes, change the section that names it.
  */
 
-const UPDATED = '2 October 2026'
+const UPDATED = '26 December 2026'
 
 const SECTIONS: Array<{ id: string; title: string; body: React.ReactNode }> = [
   {
@@ -61,6 +61,10 @@ const SECTIONS: Array<{ id: string; title: string; body: React.ReactNode }> = [
             market-data requests made while you use the app, which notes which account made the request but never what you
             typed.
           </li>
+          <li>
+            <strong>Visit counts:</strong> which pages are opened, the site you came from, and your country, browser and type
+            of device. These are not linked to your account.
+          </li>
         </ul>
         <p>
           We never ask for bank details, card numbers or government IDs. No real money ever moves through Papaldo.
@@ -91,7 +95,7 @@ const SECTIONS: Array<{ id: string; title: string; body: React.ReactNode }> = [
             <strong>Supabase</strong> stores the database and handles sign-in.
           </li>
           <li>
-            <strong>Vercel</strong> hosts the website.
+            <strong>Vercel</strong> hosts the website and counts visits, without cookies.
           </li>
           <li>
             <strong>Google</strong>, only if you choose to sign in with Google.

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono, Figtree } from 'next/font/google'
 
+import { Analytics } from '@vercel/analytics/next'
 import { ThemeProvider } from "next-themes"
 import './globals.css'
 import { cn } from "@/lib/utils";
@@ -57,6 +58,7 @@ export default function RootLayout({
           <NavigationProgress />
           {children}
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   )
