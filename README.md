@@ -29,11 +29,17 @@ You answer six questions, get a risk level, and see the funds and companies that
 | **See the whole market** | **Learn one lesson at a time** |
 | ![Heatmap of companies sized by value and colored by the day's move](public/landing/shots/markets-laptop.webp) | ![Tutorial Mode explaining the Cost of Waiting tool](public/landing/shots/learn-laptop.webp) |
 
+**It works on a phone too, with nothing to install.**
+
+| Dashboard | Orders | Lessons |
+|---|---|---|
+| ![Dashboard on a phone](public/landing/shots/dashboard-phone.webp) | ![Practice order on a phone](public/landing/shots/trade-phone.webp) | ![Lesson on a phone](public/landing/shots/learn-phone.webp) |
+
 ## What you can do
 
 - **Risk quiz:** six questions with three choices each. You can retake it, and earlier results are kept.
-- **Practice portfolio:** 70 US companies and funds. No borrowing and no short selling.
-- **Markets:** prices, a sector heatmap, and the PSEi compared with New York.
+- **Practice portfolio:** 70 US companies and funds across twelve sectors. No borrowing and no short selling.
+- **Markets:** prices, a sector heatmap, and fifteen years of the PSEi compared with New York.
 - **Money tools:** cost of waiting, dollar-cost averaging, purchasing power, budget, savings and returns.
 - **Community:** public profiles, friends and a blog.
 - **Pesos or dollars:** switch the display at any time.
